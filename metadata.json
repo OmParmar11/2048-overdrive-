@@ -1,0 +1,6 @@
+{
+  "name": "2048: OVERDRIVE",
+  "description": "High-octane 2D mobile puzzle game featuring Classic, Zen 5x5, and 60s Blitz modes, Fever Rainbow Wildcards, tactile power-ups, and unlockable luxury themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
